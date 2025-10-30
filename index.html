@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Strength Tester</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>🔐 Password Strength Tester</h1>
+        <p>Type your password to test its strength:</p>
+        
+        <div class="password-box">
+            <input 
+                type="password" 
+                id="password" 
+                placeholder="Enter password"
+                oninput="checkPassword()"
+            />
+            <button id="togglePassword" onclick="togglePassword()">👁️</button>
+        </div>
+
+        <div class="meter">
+            <div id="strength-bar"></div>
+        </div>
+
+        <p id="strength-text">Strength: </p>
+        <ul id="suggestions"></ul>
+
+        <button id="generateBtn" onclick="generatePassword()">🎲 Generate Strong Password</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
